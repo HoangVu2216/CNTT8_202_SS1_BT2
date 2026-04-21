@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="sAu2cqFERxO6FiM08b_e">
+    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AGAVTUmSAGRpi5dD4aUN-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;, serif; font-size: 18.6667px; font-variant: normal; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255); vertical-align: baseline;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; font-weight: bolder;&quot;&gt;STUDENTS&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;, serif; font-size: 18.6667px; font-variant: normal; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255); vertical-align: baseline;&quot;&gt; &lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="AGAVTUmSAGRpi5dD4aUN-6" edge="1" parent="1" source="AGAVTUmSAGRpi5dD4aUN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="AGAVTUmSAGRpi5dD4aUN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AGAVTUmSAGRpi5dD4aUN-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;, serif; font-size: 18.6667px; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;Fullname&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="470" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="AGAVTUmSAGRpi5dD4aUN-5" edge="1" parent="1" source="AGAVTUmSAGRpi5dD4aUN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AGAVTUmSAGRpi5dD4aUN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AGAVTUmSAGRpi5dD4aUN-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;code data-start=&quot;1138&quot; data-end=&quot;1150&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 17px;&quot;&gt;&lt;u&gt;student_id&lt;/u&gt;&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
